@@ -1,0 +1,21 @@
+Algoritmo "ExemploTomadaDecisaoSimples"
+// Disciplina   : [Logica de Programação com Visualg e Javasoript]
+// Professor   : Jailson
+// Descrição   : Solicita que o usuário digite um valor e tome um decisão
+// Autor(a)    : Nome do(a) aluno(a)
+// Data atual  : 23/03/2026
+Var
+// Seção de Declarações das variáveis 
+numero:inteiro
+
+
+Inicio
+// Seção de Comandos, procedimento, funções, operadores, etc...
+Escreval ("Programa de Tomada de Decisão Simples")
+Escreval ("Digite un valor")
+leia(numero)
+SE numero > 10 então
+    Escreval ("Número digitado é maior que 10")
+
+
+Fimalgoritmo
